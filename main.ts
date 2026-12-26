@@ -1,4 +1,4 @@
-// Horizon Drift — The Eight Bells of Aurel
+// AETHERIA — Song of the Skybound Isles
 // make.fun competition entrypoint.
 //
 // Node standard library only. Resolves every path from import.meta.url
@@ -32,7 +32,8 @@ const CAPS = {
   game_path_max_bytes: 1000,
 };
 
-const VERSION = '11.0.0';
+const VERSION = '13.0.0';
+const GAME_TITLE = 'AETHERIA — Song of the Skybound Isles';
 
 function fileUrlDir(url) {
   // import.meta.url is a file:// URL; resolve '.' against it to get the dir URL.
@@ -95,7 +96,7 @@ function main() {
 
   const dossier = buildDossier(OUTPUT_DIR, CAPS);
   writeFileSync(join(OUTPUT_DIR, 'dossier.json'), dossier);
-  console.log('Horizon Drift v' + VERSION + ' dossier written');
+  console.log(GAME_TITLE + ' v' + VERSION + ' dossier written');
 }
 
 main();

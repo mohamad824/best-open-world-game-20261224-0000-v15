@@ -2,17 +2,17 @@
 
 ## Project
 
-best-open-world-game-20261224-0000-v9. Open-world action RPG "Horizon Drift — The Eight Bells of Aurel".
+best-open-world-game-20261224-0000-v13. Open-world action RPG "AETHERIA — Song of the Skybound Isles".
 
 ## Structure
 
 - `game/index.html` loads 13 classic scripts in order into global `window.HD`.
 - `game/src/*.js` — game modules (13 source files).
 - `vendor/three.min.js` — Three.js r125 with ACES tone mapping and sRGB encoding.
-- `screenshots/` — seven JPEGs 1280x720, each <= 262144 bytes, quality 82, visibly different. Covers: cover, boss, map, inventory, forest, snow, mobile.
+- `screenshots/` — four JPEGs 1280x720, each <= 262144 bytes, quality 82, visibly different. Covers: cover, boss, map, inventory.
 - `main.ts` — dossier generator (double-run byte-identical, outputs to /output).
 - `serve.ts` — dev server (serves game/ on port 18099).
-- `shots.json` — screenshot manifest (7 scenes: cover, boss, map, inventory, forest, snow, mobile).
+- `shots.json` — screenshot manifest (4 scenes: cover, boss, map, inventory).
 - `README.md` — project readme with badges, run controls, systems list.
 - `AGENTS.md` — this file, architecture and workflow guide.
 
@@ -96,3 +96,11 @@ The project uses a single global `window.HD` namespace to share state between al
 - Inventory shot: inventory overlay with rarity grid, hero preview, stats, 4-branch skill tree.
 - Rendering: PCFSoftShadowMap shadows, ACES filmic tone mapping, sRGB output encoding, fog, rim/point lights, particles.
 - Imperfect: stylized low-poly models; hero legs slender; lava pools read gold under tone mapping.
+
+### v13 Art Module
+
+- `game/src/art-v13.js` — v13 art direction module: controlled stage dioramas cover/town/boss/map/inventory, deterministic seeded scene dressing; sky follows camera; no bloom/DOF claimed.
+- Cover stage: anime hero+companion, busy town plaza NPCs, river bridge with boat (teal-trim hull, white XY-plane sail facing +z, teal emblem disc), castle, bright sky.
+- Town stage: bright anime plaza, tiled ground, fountain, market stalls, houses, walkers, bunting, particles.
+- Boss stage: Aurelion, Warden of Tides, giant tide golem ~11 units tall grounded in circular stone arena r20 with broken pillars, glowing teal rune ring torus, shallow water ring, ground crack glow, mist ring, orbiting water orbs, shoulder waterfall arcs; hero foreground left, companion; boss HP bar; camera pos(0,4.2,15) look(0,4.6,-14).
+- Map/Inventory shots: town stage with HUD minimap/compass/quest panel and inventory grid/stats.

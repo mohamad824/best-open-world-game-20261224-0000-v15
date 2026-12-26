@@ -1,10 +1,10 @@
-# Horizon Drift — The Eight Bells of Aurel
+# AETHERIA — Song of the Skybound Isles
 
 [![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
-[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/mohamad824/best-open-world-game-20261224-0000-v12/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
-[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/mohamad824/best-open-world-game-20261224-0000-v12/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/mohamad824/best-open-world-game-20261224-0000-v13/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/mohamad824/best-open-world-game-20261224-0000-v13/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
-v12 full-3D cover — face visible 3/4, circlet on hair, deep crimson cape, deep green pines, elder NPC at bridge; — rider galloping over arched wooden bridge toward castle landmark at sunset, timber village with rotating windmill, elder dialog, circular minimap, quest panel and controls HUD; boss arena with ember golem; map and inventory screens.
+v13 anime open-world action RPG — AETHERIA — Song of the Skybound Isles. Bright anime town plaza with NPC traffic, river bridge boat, castle landmark, elemental boss arena (Aurelion, Warden of Tides), plus map and inventory diorama shots. Controlled stage dioramas rendered with Three.js r125.
 
 ## Run
 
@@ -17,39 +17,45 @@ cd game && python3 -m http.server 18099
 
 WASD move, Space jump, Shift sprint, E interact/mount, Tab inventory, M map, Q dodge, LMB attack, RMB block, R bow, I skills, J journal, K open menus, Esc pause, F3 debug toggle, T fast travel; touch joystick (left half) / tap attack (right half) and gamepad axes+buttons supported; tutorial toasts at 2s/8s/16s/26s.
 
-## World / Biomes
+## Art / Rendering v13 (honest claims)
 
-Five biomes: Emerald Pine Forest, Golden Meadow, Amber Desert, Snow Mountains, Turquoise Coast. Golden route connects settlements. River flows from snow peaks to sea. Dirt paths connect near settlements. Five landmarks with shrine lights. Procedural terrain seeded for deterministic world. Enhanced vertex colours with height/slope noise patches, dirt path brown, sand shore, rock strata bands, snow height. CanvasTexture speckle repeat on terrain for richer ground detail. Richer vertex colors: grass light/dark noise patches, dirt path brown, sand shore, rock slope grey-brown strata bands, snow height. Procedural CanvasTexture speckle repeat on terrain material. Vegetation: instanced pine + round trees + palms coast + cactus desert; grass tufts instanced thousands with wind sway via material onBeforeCompile time uniform (expose HD.envTime); flowers, bushes, mushrooms, rocks varied. Dense near settlements/paths. Village props: houses tiled roofs glowing windows doors chimneys, fences, well, cart, lanterns emissive+few PointLights, wooden bridge posts+rails over river, beacon tower, stone ruins, cave mouth. Reuse existing settlement builder, add detail meshes. Water: transparent animated waves, specular glitter, foam bank strip, waterfall+spray particles near village if feasible.
+Controlled stage dioramas (cover/town/boss/map/inventory), deterministic seeded scene dressing; sky follows camera; no bloom/DOF claimed.
 
-## Rendering v9 (honest claims)
-
-Full 3D environment rendered with Three.js r125 WebGL:
-- **Sunset sky shader** — procedural gradient sky with sun disc/halo and stars
-- **Sculpted vertex-color ground** — biome vertex colours with noise patches and CanvasTexture speckle
-- **River shader + arched bridge** — animated water with specular glitter and arched stone bridge
-- **Detailed village + windmill** — houses, fences, well, cart, lanterns, beacon tower, stone ruins, windmill
-- **Instanced grass/flowers** — instanced grass tufts and flower clusters with distance LOD
-- **Layered mountains** — distant mountain cones with snow caps and midground hills
-- **Volcanic boss arena** — lava, obsidian, crystals around the boss
-- **Instanced vegetation** — pine, round trees, palms, cactus, bushes, mushrooms, rocks via InstancedMesh with distance LOD
-- **Village props** — houses, fences, well, cart, lanterns, bridge, beacon tower, stone ruins
-- **Water** — MeshPhongMaterial transparent animated waves with Phong specular glitter and foam bank strip
-- **Sky gradient** — procedural shader sky gradient with weather states and vignette overlay
-- **Shadows** — PCFSoftShadowMap shadow mapping on terrain and props
-- **Particles** — chimney smoke, campfire sparks, dust, fireflies, leaves (THREE.Points)
-- **Terrain vertex colors** — biome vertex colours (grass/dirt/sand/rock/snow) with noise patches and CanvasTexture speckle
-- **ACES filmic tone mapping** (renderer.toneMapping = THREE.ACESFilmicToneMapping)
-- **sRGB output encoding** (renderer.outputEncoding = THREE.sRGBEncoding)
-- **Vignette grading** — screen-space vignette overlay
-- **Controlled stage dioramas** (cover/boss/map/inventory/forest/snow/mobile) with sky following camera; no floating props except particles/birds/clouds
-- **Not claimed**: bloom, DOF, 60fps Android
-- **Coverage**: cover, boss, map, inventory, forest, snow, mobile scenes
+- **Cover stage** — anime hero + companion, busy town plaza NPCs, river bridge with boat, castle in background, bright sky, title top, HUD edges.
+- **Town stage** — bright anime plaza, tiled ground, fountain, market stalls, houses, walkers, bunting, particles.
+- **Boss stage** — Aurelion, Warden of Tides, giant tide golem ~11 units tall grounded in circular stone arena r20 with broken pillars, glowing teal rune ring, shallow water ring, ground cracks, mist ring, orbiting water orbs, waterfall arcs; hero foreground; boss HP bar.
+- **Map shot** — town stage with HUD minimap, compass and quest panel.
+- **Inventory shot** — town stage with HUD inventory grid, hero preview, stats.
+- **Rendering** — PCFSoftShadowMap shadows, ACES filmic tone mapping, sRGB output encoding, fog, rim/point lights, particles (chimney smoke, sparks, petals, river sparkles), procedural CanvasTexture textures (grass, plaza, wood, roof, water, castle, awning).
+- **Not claimed**: bloom, DOF, 60fps Android, custom bitmap font.
+- **Coverage**: cover, boss, map, inventory scenes.
 
 ### Camera Parameters (shot mode)
 
-- **Cover**: Camera 12 units in front of hero, height ground+3.0, look at hero ground+1.7. Hero left-center 3/4 face visible stride, horse beside. Dirt path foreground corner -> bridge over river midground, village lit windows+beacon right, pines+snow mountains background, dusk gradient+clouds, grass/flowers foreground corners. Title big top, HUD edges, quest panel smaller.
-- **Boss**: Camera 45 units from golem, height ground+10, look at golem ground+4. Full body in frame.
-- **Map**, **Inventory**, **Forest**, **Snow**, **Mobile**: Fixed camera positions with HUD state tweaks.
+- **Cover**: Camera 12 units in front of hero, height ground+3.0, look at hero ground+1.7. Hero left-center 3/4 face visible stride. Town plaza foreground, river bridge midground, castle background, bright sky+clouds. Title big top, HUD edges, quest panel smaller.
+- **Boss**: Camera pos (0,4.2,15) look (0,4.6,-14). Boss whole body in frame head to feet, hero foreground left.
+- **Map**, **Inventory**: Fixed camera positions with HUD state tweaks.
+
+## Screenshots
+
+1. `1-cover.jpg` — cover: anime hero+companion, busy town plaza NPCs, river bridge boat, castle landmark, bright sky.
+2. `2-boss.jpg` — boss: Aurelion, Warden of Tides tide golem in circular stone arena, hero foreground, boss bar.
+3. `3-map.jpg` — map: town stage with minimap, compass and quest panel HUD.
+4. `4-inventory.jpg` — inventory: rarity grid, hero preview, stats and skill tree HUD.
+
+## Implemented systems (honest)
+
+- **Terrain**: Seeded heightfield world with streamed square tiles, biome-coloured vertex data enhanced with noise patches and CanvasTexture speckle, rivers, roads, golden route, caves, settlements, and nature props (trees, rocks, flowers, pine, round trees, palms, cactus, bushes, mushrooms) with instancing and distance LOD. Vertex colours richer: grass light/dark noise patches, dirt path brown, sand shore, rock slope grey-brown strata bands, snow height. Procedural CanvasTexture speckle repeat on terrain material.
+- **Hero & mounts**: Low-poly hero with physics (movement, jump, glide, swim, climb, dodge), horse model, boat, cart. Mount/dismount switching. Stamina/speed system with road bonuses.
+- **Creatures & bosses**: Deer, bandits (patrol/suspicious/chase/attack/flee state machine), three boss types. Elemental boss Aurelion, Warden of Tides, tide golem ~11 units tall grounded in a stone arena with teal rune ring and water effects. Frost and Gloom bosses use simplified box models.
+- **Combat**: Melee combo with parry timing, bow aim, dodge-roll with i-frames, block-stamina tradeoff, damage numbers, hit sparks, lock-on targeting.
+- **HUD**: Minimap (biome colours, route line, settlements, landmarks, fog-of-war, hero arrow), compass (8-direction labels, objective marker), inventory grid (rarity-coloured cells), quest panel, boss HP bar (boss shot only), phase banner, toast notifications, vignette overlay.
+- **Story**: Eight chapters with bell objectives, chapter tasks, villager NPCs at settlements, random events, trade prices.
+- **Inventory**: Equipment grid with rarity colours (common/rare/epic/legendary), equippable items with stats, crafting system, skill tree (4 paths: Warrior/Hunter/Explorer/Crafter), coin/wight tracking.
+- **Save/Load**: LocalStorage autosave (version 1, auto-key `hd_autosave`), three slots, migration fallback.
+- **Shot mode**: Fixed camera per scene (cover/boss/map/inventory) with HUD overlay, title ribbon, prop clearing near hero (radius 3 around hero feet only), UI state tweaks. Camera parameters updated: cover distance 12.
+- **Audio synth**: Calm/boss/combat audio state crossfade, start-on-first-interaction.
+- **Dossier generator**: main.ts runs once to copy game/ and screenshots/ into /output, then builds dossier.json via `buildDossier` from vendor/makefun-game.ts. Double-run byte-identical.
 
 ## Simplified / Unfinished
 
@@ -82,36 +88,4 @@ Full 3D environment rendered with Three.js r125 WebGL:
 - Save/load slot UI not connected to actual DOM elements in menu.
 - Shot mode HUD compass hidden only for cover shot; should be hidden for boss/inventory/too.
 - No cross-play or network features (single-player only by design).
-- Seven shot scenes total (cover, boss, map, inventory, forest, snow, mobile).
-
-## Rendering v10 (honest claims)
-
-v10 is a big visual upgrade layered as `game/src/art-v10.js` on the proven v9 stages:
-
-- **Cover stage**: new human-proportioned hero (face/hair/armor, crimson cape+scarf, upright teal-gold shield, glowing diagonal sword), detailed horse, windmill with rotating blades, bell tower, arched bridge, NPC villagers, birds and 3D clouds, dusk gradient sky.
-- **Boss stage**: grounded Ember Golem about 15 units tall, magma core/eyes and lava cracks, in a volcanic basalt arena with lava cracks/pools, obsidian crystals, broken pillars, deliberate floating rocks with rune glow, ember particles, volcanic spires, hero foreground.
-- **Map shot**: parchment world-map overlay with landmarks, route line, legend, quests, region bars.
-- **Inventory shot**: inventory overlay with rarity grid, hero preview, stats, 4-branch skill tree.
-
-Rendering: PCFSoftShadowMap shadows, ACES filmic tone mapping, sRGB output encoding, fog, rim/point lights, particles (chimney smoke, campfire sparks, dust, fireflies, leaves, embers). **No bloom pass is claimed.** Screenshots regenerated from real renders.
-
-### Imperfect
-
-- Stylized low-poly models throughout.
-- Hero legs slender.
-- Lava pools read gold under tone mapping.
-
-### Implemented systems
-
-
-- **Terrain**: Seeded heightfield world with streamed square tiles, biome-coloured vertex data enhanced with noise patches and CanvasTexture speckle, rivers, roads, golden route, caves, settlements, and nature props (trees, rocks, flowers, pine, round trees, palms, cactus, bushes, mushrooms) with instancing and distance LOD.
-- **Hero & mounts**: Low-poly hero with physics (movement, jump, glide, swim, climb, dodge), horse model, boat, cart. Mount/dismount switching. Stamina/speed system with road bonuses.
-- **Creatures & bosses**: Deer, bandits (patrol/suspicious/chase/attack/flee state machine), three boss types. Ember Golem rebuilt with stone torso, huge arms with fists, legs, horned head, glowing orange eyes and cracks (9+ units tall). Frost and Gloom bosses use simplified box models.
-- **Combat**: Melee combo with parry timing, bow aim, dodge-roll with i-frames, block-stamina tradeoff, damage numbers, hit sparks, lock-on targeting.
-- **HUD**: Minimap (biome colours, route line, settlements, landmarks, fog-of-war, hero arrow), compass (8-direction labels, objective marker), inventory grid (rarity-coloured cells), quest panel, boss HP bar (boss shot only), phase banner, toast notifications, vignette overlay.
-- **Story**: Eight chapters with bell objectives, chapter tasks, villager NPCs at settlements, random events, trade prices.
-- **Inventory**: Equipment grid with rarity colours (common/rare/epic/legendary), equippable items with stats, crafting system, skill tree (4 paths: Warrior/Hunter/Explorer/Crafter), coin/wight tracking.
-- **Save/Load**: LocalStorage autosave (version 1, auto-key `hd_autosave`), three slots, migration fallback.
-- **Shot mode**: Fixed camera per scene (cover/boss/map/inventory/forest/snow/mobile) with HUD overlay, beacon placement, prop clearing near hero (radius 3 around hero feet only), UI state tweaks (compass/hidden, title ribbon). Camera parameters updated: cover distance 12.
-- **Audio synth**: Calm/boss/combat audio state crossfade, start-on-first-interaction.
-- **Dossier generator**: main.ts runs once to copy game/ and screenshots/ into /output, then builds dossier.json via `buildDossier` from vendor/makefun-game.ts. Double-run byte-identical.
+- Four shot scenes total (cover, boss, map, inventory).

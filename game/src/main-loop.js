@@ -77,6 +77,7 @@ var shotCam = null; // {pos, look} explicit shot camera override
 		if (window.HD && HD.artV10 && HD.artV10.init) { try { HD.artV10.init(scene, camera, renderer); } catch (e) {} };
 		if (window.HD && HD.artV11 && HD.artV11.init) { try { HD.artV11.init(scene, camera, renderer); } catch (e) {} };
 		if (window.HD && HD.artV12 && HD.artV12.init) { try { HD.artV12.init(scene, camera, renderer); } catch (e) {} };
+		if (window.HD && HD.artV13 && HD.artV13.init) { try { HD.artV13.init(scene, camera, renderer); } catch (e) {} };
 
     // deterministic wildlife / enemies / bosses
     HD.creatures.spawnDeer(-300, 100);
@@ -555,7 +556,9 @@ if (mode === 'cover') {
     var ac11 = (window.HD && HD.artV11 && HD.artV11.setupShot) ? HD.artV11.setupShot(mode) : null;
     if (ac11) { shotCam = ac11; }
     var ac12 = (window.HD && HD.artV12 && HD.artV12.setupShot) ? HD.artV12.setupShot(mode) : null;
+    var ac13 = (window.HD && HD.artV13 && HD.artV13.setupShot) ? HD.artV13.setupShot(mode) : null;
     if (ac12) { shotCam = ac12; }
+    if (ac13) { shotCam = ac13; }
   }
 
   // ------------------------------------------------------------------ input
@@ -747,6 +750,7 @@ if (mode === 'cover') {
 		if (window.HD && HD.artV10 && HD.artV10.update) { try { HD.artV10.update(dt, HD.envTime || 0); } catch (e) {} }
 		if (window.HD && HD.artV11 && HD.artV11.update) { try { HD.artV11.update(dt, HD.envTime || 0); } catch (e) {} }
 		if (window.HD && HD.artV12 && HD.artV12.update) { try { HD.artV12.update(dt, HD.envTime || 0); } catch (e) {} }
+		if (window.HD && HD.artV13 && HD.artV13.update) { try { HD.artV13.update(dt, HD.envTime || 0); } catch (e) {} }
     HD.terrain.update(HD.hero.position.x, HD.hero.position.z);
     HD.hero.update(dt, input, camera, HD.terrain);
     HD.combat.update(dt, input, HD.hero, HD.creatures, camera);
@@ -987,6 +991,7 @@ if (mode === 'cover') {
     if (state === 'shot' && window.HD && HD.artV10 && HD.artV10.update) { try { HD.artV10.update(dt, HD.envTime || 0); } catch (e) {} }
     if (state === 'shot' && window.HD && HD.artV11 && HD.artV11.update) { try { HD.artV11.update(dt, HD.envTime || 0); } catch (e) {} }
     if (state === 'shot' && window.HD && HD.artV12 && HD.artV12.update) { try { HD.artV12.update(dt, HD.envTime || 0); } catch (e) {} }
+    if (state === 'shot' && window.HD && HD.artV13 && HD.artV13.update) { try { HD.artV13.update(dt, HD.envTime || 0); } catch (e) {} }
     try { renderer.render(scene, camera); } catch (e) { autotestResult.errors.push(String(e)); }
     if (debug) _drawDebug(dt);
   }
@@ -1036,8 +1041,8 @@ if (mode === 'cover') {
     var t = document.createElement('div');
     t.id = 'title-screen';
     t.style.cssText = 'position:absolute;inset:0;background:linear-gradient(180deg,#0b0e1a,#1a2332);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;font-family:sans-serif;z-index:50;';
-    t.innerHTML = '<h1 style="color:#ffd54f;font-size:56px;margin:0 0 16px;text-shadow:0 2px 8px #000">HORIZON DRIFT</h1>' +
-      '<div style="font-size:18px;color:#cfdef3;margin-bottom:8px">The Eight Bells of Aurel</div>' +
+    t.innerHTML = '<h1 style="color:#ffd54f;font-size:56px;margin:0 0 16px;text-shadow:0 2px 8px #000">AETHERIA</h1>' +
+      '<div style="font-size:18px;color:#cfdef3;margin-bottom:8px">Song of the Skybound Isles</div>' +
       '<button style="padding:12px 24px;background:#ffd54f;color:#1a1a1a;border:none;border-radius:6px;font-weight:bold;margin:6px;cursor:pointer" onclick="HD._startGame()">New Game</button>' +
       '<button style="padding:12px 24px;background:rgba(255,255,255,0.12);color:#fff;border:none;border-radius:6px;font-weight:bold;margin:6px;cursor:pointer" onclick="HD._startGame()">Continue</button>' +
       '<button style="padding:12px 24px;background:rgba(255,255,255,0.12);color:#fff;border:none;border-radius:6px;font-weight:bold;margin:6px;cursor:pointer" onclick="HD.hud.openMenu(\'settings\')">Settings</button>' +

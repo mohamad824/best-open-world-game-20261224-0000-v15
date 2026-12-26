@@ -1,13 +1,10 @@
 {
-  "entry": "HORIZON DRIFT — The Eight Bells of Aurel",
+  "entry": "AETHERIA — Song of the Skybound Isles",
   "shots": [
-    { "file": "1-cover.jpg", "scene": "cover", "description": "Cover: golden dusk, hero on paved route with horse, bell beacon, river, village, forest, snow mountain, lighthouse." },
-    { "file": "2-boss.jpg", "scene": "boss", "description": "Boss: Ember Golem in desert ruins arena, hero mid-dodge, telegraph ring, damage numbers, boss bar." },
-    { "file": "3-map.jpg", "scene": "map", "description": "Map: full world map panel left, hero on horse at river bridge right." },
-    { "file": "4-inventory.jpg", "scene": "inventory", "description": "Inventory: panel left, hero in coastal port market right." },
-    { "file": "5-forest.jpg", "scene": "forest", "description": "Forest: hero in emerald pine forest, bell beacon, golden route." },
-    { "file": "6-snow.jpg", "scene": "snow", "description": "Snow: hero in snow mountains, bell beacon." },
-    { "file": "7-mobile.jpg", "scene": "mobile", "description": "Mobile: hero at lighthouse, touch controls." }
+    { "file": "1-cover.jpg", "scene": "cover", "description": "Cover: anime hero+companion, busy town plaza NPCs, river bridge boat, castle landmark, bright sky." },
+    { "file": "2-boss.jpg", "scene": "boss", "description": "Boss: Aurelion, Warden of Tides tide golem in circular stone arena, hero foreground, boss bar." },
+    { "file": "3-map.jpg", "scene": "map", "description": "Map: town stage with minimap, compass and quest panel HUD." },
+    { "file": "4-inventory.jpg", "scene": "inventory", "description": "Inventory: rarity grid, hero preview, stats and skill tree HUD." }
   ],
   "seed": 7,
   "size": [1280, 720],

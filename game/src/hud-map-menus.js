@@ -66,7 +66,7 @@ var HD = window.HD || (window.HD = {});
 
       var ui = document.createElement('div'); ui.id = 'hd-ui';
       ui.innerHTML = [
-        '<div id="title-ribbon">HORIZON DRIFT</div>',
+        '<div id="title-ribbon">AETHERIA</div>',
         '<div id="quest-card" class="hud-panel"><div style="font-weight:bold;color:#ffd54f">Chapter <span id="q-ch">1</span> — <span id="q-title">The Dawn Bell</span></div><div id="q-task">Ring the dawn bell.</div><div id="q-dist" style="font-size:12px;opacity:0.85">Distance: --</div></div>',
         '<div id="compass" class="hud-panel"><canvas id="compass-canvas" width="420" height="30"></canvas></div>',
         '<div id="minimap" class="hud-panel"><canvas id="minimap-canvas" width="170" height="170"></canvas></div>',
