@@ -1,10 +1,10 @@
 # AETHERIA — Song of the Skybound Isles
 
 [![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
-[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/mohamad824/best-open-world-game-20261224-0000-v14/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
-[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/mohamad824/best-open-world-game-20261224-0000-v14/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/mohamad824/best-open-world-game-20261224-0000-v15/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/mohamad824/best-open-world-game-20261224-0000-v15/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
-v14 anime open-world action RPG — AETHERIA — Song of the Skybound Isles. Bright anime town plaza with NPC traffic, river bridge boat, castle landmark, elemental boss arena (Aurelion, Warden of Tides), plus map and inventory diorama shots. Controlled stage dioramas rendered with Three.js r125.
+v15 anime open-world action RPG — AETHERIA — Song of the Skybound Isles. Wide multi-district city (market plaza, harbour+lake+lighthouse, residential west, castle hill, bell temple, dominant diagonal river, two bridges, 90+ NPCs), elemental boss arena (Aurelion, Warden of Tides), plus map and inventory diorama shots. Controlled stage dioramas rendered with Three.js r125.
 
 Systems: 5 biomes, 8 chapters ringing the Eight Bells, 3 boss types, horse/boat/cart mounts plus glide/swim/climb, crafting, 4-path skill tree, inventory rarity grid, minimap with fog-of-war.
 
@@ -19,7 +19,7 @@ cd game && python3 -m http.server 18099
 
 WASD move, Space jump, Shift sprint, E interact/mount, Tab inventory, M map, Q dodge, LMB attack, RMB block, R bow, I skills, J journal, K open menus, Esc pause, F3 debug toggle, T fast travel; touch joystick (left half) / tap attack (right half) and gamepad axes+buttons supported; tutorial toasts at 2s/8s/16s/26s.
 
-## Art / Rendering v14 (honest claims)
+## Art / Rendering v15 (honest claims)
 
 Controlled stage dioramas (cover/town/boss/map/inventory), deterministic seeded scene dressing; sky follows camera; no bloom/DOF claimed.
 
@@ -34,9 +34,10 @@ Controlled stage dioramas (cover/town/boss/map/inventory), deterministic seeded 
 
 ### Camera Parameters (shot mode)
 
-- **Cover**: Camera 12 units in front of hero, height ground+3.0, look at hero ground+1.7. Hero left-center 3/4 face visible stride. Town plaza foreground, river bridge midground, castle background, bright sky+clouds. Title big top, HUD edges, quest panel smaller.
-- **Boss**: Camera pos (0,4.2,15) look (0,4.6,-14). Boss whole body in frame head to feet, hero foreground left.
-- **Map**, **Inventory**: Fixed camera positions with HUD state tweaks.
+- **Town/Cover**: Camera pos (-4,6.5,40) look (4,5,-30). Wide multi-district city.
+- **Boss**: Camera pos (0,5.5,24) look (0,6,-16).
+- **Map**: Camera pos (0,42,86) look (0,0,-34). Parchment city map panel over wide multi-district town stage.
+- **Inventory**: Fixed camera positions with HUD state tweaks.
 
 ## Screenshots
 

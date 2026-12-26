@@ -79,6 +79,7 @@ var shotCam = null; // {pos, look} explicit shot camera override
 		if (window.HD && HD.artV12 && HD.artV12.init) { try { HD.artV12.init(scene, camera, renderer); } catch (e) {} };
 		if (window.HD && HD.artV13 && HD.artV13.init) { try { HD.artV13.init(scene, camera, renderer); } catch (e) {} };
 		if (window.HD && HD.artV14 && HD.artV14.init) { try { HD.artV14.init(scene, camera, renderer); } catch (e) {} };
+		if (window.HD && HD.artV15 && HD.artV15.init) { try { HD.artV15.init(scene, camera, renderer); } catch (e) {} };
 
     // deterministic wildlife / enemies / bosses
     HD.creatures.spawnDeer(-300, 100);
@@ -559,9 +560,11 @@ if (mode === 'cover') {
     var ac12 = (window.HD && HD.artV12 && HD.artV12.setupShot) ? HD.artV12.setupShot(mode) : null;
     var ac13 = (window.HD && HD.artV13 && HD.artV13.setupShot) ? HD.artV13.setupShot(mode) : null;
     var ac14 = (window.HD && HD.artV14 && HD.artV14.setupShot) ? HD.artV14.setupShot(mode) : null;
+    var ac15 = (window.HD && HD.artV15 && HD.artV15.setupShot) ? HD.artV15.setupShot(mode) : null;
     if (ac12) { shotCam = ac12; }
     if (ac13) { shotCam = ac13; }
     if (ac14) { shotCam = ac14; }
+    if (ac15) { shotCam = ac15; }
   }
 
   // ------------------------------------------------------------------ input
@@ -755,6 +758,7 @@ if (mode === 'cover') {
 		if (window.HD && HD.artV12 && HD.artV12.update) { try { HD.artV12.update(dt, HD.envTime || 0); } catch (e) {} }
 		if (window.HD && HD.artV13 && HD.artV13.update) { try { HD.artV13.update(dt, HD.envTime || 0); } catch (e) {} }
 		if (window.HD && HD.artV14 && HD.artV14.update) { try { HD.artV14.update(dt, HD.envTime || 0); } catch (e) {} }
+		if (window.HD && HD.artV15 && HD.artV15.update) { try { HD.artV15.update(dt, HD.envTime || 0); } catch (e) {} }
     HD.terrain.update(HD.hero.position.x, HD.hero.position.z);
     HD.hero.update(dt, input, camera, HD.terrain);
     HD.combat.update(dt, input, HD.hero, HD.creatures, camera);
@@ -997,6 +1001,7 @@ if (mode === 'cover') {
     if (state === 'shot' && window.HD && HD.artV12 && HD.artV12.update) { try { HD.artV12.update(dt, HD.envTime || 0); } catch (e) {} }
     if (state === 'shot' && window.HD && HD.artV13 && HD.artV13.update) { try { HD.artV13.update(dt, HD.envTime || 0); } catch (e) {} }
     if (state === 'shot' && window.HD && HD.artV14 && HD.artV14.update) { try { HD.artV14.update(dt, HD.envTime || 0); } catch (e) {} }
+    if (state === 'shot' && window.HD && HD.artV15 && HD.artV15.update) { try { HD.artV15.update(dt, HD.envTime || 0); } catch (e) {} }
     try { renderer.render(scene, camera); } catch (e) { autotestResult.errors.push(String(e)); }
     if (debug) _drawDebug(dt);
   }

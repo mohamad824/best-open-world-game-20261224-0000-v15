@@ -1,6 +1,7 @@
 // AETHERIA — Song of the Skybound Isles
 // make.fun competition entrypoint.
 //
+// AETHERIA v15: wide multi-district city stage.
 // Node standard library only. Resolves every path from import.meta.url
 // (never process.cwd()). Copies game/ and screenshots/ from beside this file
 // into process.env.MAKEFUN_OUTPUT_DIR ?? '/output', clearing only the
@@ -32,7 +33,7 @@ const CAPS = {
   game_path_max_bytes: 1000,
 };
 
-const VERSION = '14.0.0';
+const VERSION = '15.0.0';
 const GAME_TITLE = 'AETHERIA — Song of the Skybound Isles';
 
 function fileUrlDir(url) {
