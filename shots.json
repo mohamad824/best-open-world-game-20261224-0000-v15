@@ -1,10 +1,10 @@
 {
   "entry": "AETHERIA — Song of the Skybound Isles",
   "shots": [
-    { "file": "1-cover.jpg", "scene": "cover", "description": "Cover: anime hero+companion, busy town plaza NPCs, river bridge boat, castle landmark, bright sky." },
-    { "file": "2-boss.jpg", "scene": "boss", "description": "Boss: Aurelion, Warden of Tides tide golem in circular stone arena, hero foreground, boss bar." },
-    { "file": "3-map.jpg", "scene": "map", "description": "Map: town stage with minimap, compass and quest panel HUD." },
-    { "file": "4-inventory.jpg", "scene": "inventory", "description": "Inventory: rarity grid, hero preview, stats and skill tree HUD." }
+    { "file": "1-cover.jpg", "scene": "cover", "description": "Cover: anime hero+companion foreground, busy plaza traffic with detailed NPCs, dominant turquoise river with arched bridge and sail boats, castle landmark, bright sky." },
+    { "file": "2-boss.jpg", "scene": "boss", "description": "Boss: Aurelion, Warden of Tides tide golem in circular stone arena with water ring and waterfall, hero foreground, boss bar." },
+    { "file": "3-map.jpg", "scene": "map", "description": "Map: world map panel over town stage." },
+    { "file": "4-inventory.jpg", "scene": "inventory", "description": "Inventory: rarity grid, hero preview, stats and skill tree panel." }
   ],
   "seed": 7,
   "size": [1280, 720],

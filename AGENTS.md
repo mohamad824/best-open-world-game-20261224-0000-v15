@@ -2,7 +2,7 @@
 
 ## Project
 
-best-open-world-game-20261224-0000-v13. Open-world action RPG "AETHERIA — Song of the Skybound Isles".
+best-open-world-game-20261224-0000-v14. Open-world action RPG "AETHERIA — Song of the Skybound Isles".
 
 ## Structure
 
@@ -104,3 +104,7 @@ The project uses a single global `window.HD` namespace to share state between al
 - Town stage: bright anime plaza, tiled ground, fountain, market stalls, houses, walkers, bunting, particles.
 - Boss stage: Aurelion, Warden of Tides, giant tide golem ~11 units tall grounded in circular stone arena r20 with broken pillars, glowing teal rune ring torus, shallow water ring, ground crack glow, mist ring, orbiting water orbs, shoulder waterfall arcs; hero foreground left, companion; boss HP bar; camera pos(0,4.2,15) look(0,4.6,-14).
 - Map/Inventory shots: town stage with HUD minimap/compass/quest panel and inventory grid/stats.
+
+### v14 Art Module
+
+- `game/src/art-v14.js` — v14 art direction: river-dominant town stage, detailed NPCs, procedural textures (plaza tile, plaster walls, roof shingles, wood, water), rim light, contact blob shadows + PCFSoft shadows, ACES tone mapping. Boss stage: Aurelion tide golem arena. Screenshots still 4.

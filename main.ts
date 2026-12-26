@@ -32,7 +32,7 @@ const CAPS = {
   game_path_max_bytes: 1000,
 };
 
-const VERSION = '13.0.0';
+const VERSION = '14.0.0';
 const GAME_TITLE = 'AETHERIA — Song of the Skybound Isles';
 
 function fileUrlDir(url) {

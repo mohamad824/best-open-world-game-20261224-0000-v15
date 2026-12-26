@@ -1,10 +1,12 @@
 # AETHERIA — Song of the Skybound Isles
 
 [![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
-[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/mohamad824/best-open-world-game-20261224-0000-v13/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
-[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/mohamad824/best-open-world-game-20261224-0000-v13/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/mohamad824/best-open-world-game-20261224-0000-v14/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/mohamad824/best-open-world-game-20261224-0000-v14/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
-v13 anime open-world action RPG — AETHERIA — Song of the Skybound Isles. Bright anime town plaza with NPC traffic, river bridge boat, castle landmark, elemental boss arena (Aurelion, Warden of Tides), plus map and inventory diorama shots. Controlled stage dioramas rendered with Three.js r125.
+v14 anime open-world action RPG — AETHERIA — Song of the Skybound Isles. Bright anime town plaza with NPC traffic, river bridge boat, castle landmark, elemental boss arena (Aurelion, Warden of Tides), plus map and inventory diorama shots. Controlled stage dioramas rendered with Three.js r125.
+
+Systems: 5 biomes, 8 chapters ringing the Eight Bells, 3 boss types, horse/boat/cart mounts plus glide/swim/climb, crafting, 4-path skill tree, inventory rarity grid, minimap with fog-of-war.
 
 ## Run
 
@@ -17,15 +19,15 @@ cd game && python3 -m http.server 18099
 
 WASD move, Space jump, Shift sprint, E interact/mount, Tab inventory, M map, Q dodge, LMB attack, RMB block, R bow, I skills, J journal, K open menus, Esc pause, F3 debug toggle, T fast travel; touch joystick (left half) / tap attack (right half) and gamepad axes+buttons supported; tutorial toasts at 2s/8s/16s/26s.
 
-## Art / Rendering v13 (honest claims)
+## Art / Rendering v14 (honest claims)
 
 Controlled stage dioramas (cover/town/boss/map/inventory), deterministic seeded scene dressing; sky follows camera; no bloom/DOF claimed.
 
-- **Cover stage** — anime hero + companion, busy town plaza NPCs, river bridge with boat, castle in background, bright sky, title top, HUD edges.
-- **Town stage** — bright anime plaza, tiled ground, fountain, market stalls, houses, walkers, bunting, particles.
-- **Boss stage** — Aurelion, Warden of Tides, giant tide golem ~11 units tall grounded in circular stone arena r20 with broken pillars, glowing teal rune ring, shallow water ring, ground cracks, mist ring, orbiting water orbs, waterfall arcs; hero foreground; boss HP bar.
-- **Map shot** — town stage with HUD minimap, compass and quest panel.
-- **Inventory shot** — town stage with HUD inventory grid, hero preview, stats.
+- **Cover stage** — anime hero + companion foreground, busy plaza traffic with detailed NPC faces/hair/clothing, dominant turquoise river with arched bridge and sail boats, castle landmark, bright sky, procedural textures, rim light, contact shadows, title top, HUD edges.
+- **Town stage** — bright anime plaza with detailed NPC faces/hair/clothing, tiled ground, fountain, market stalls, houses, walkers, bunting, particles, procedural textures, rim light, contact shadows.
+- **Boss stage** — Aurelion, Warden of Tides tide golem grounded in circular stone arena with water ring and waterfall, mist ring and broken pillars; hero foreground; boss HP bar.
+- **Map shot** — world map panel over town stage.
+- **Inventory shot** — rarity grid, hero preview, stats and skill tree panel.
 - **Rendering** — PCFSoftShadowMap shadows, ACES filmic tone mapping, sRGB output encoding, fog, rim/point lights, particles (chimney smoke, sparks, petals, river sparkles), procedural CanvasTexture textures (grass, plaza, wood, roof, water, castle, awning).
 - **Not claimed**: bloom, DOF, 60fps Android, custom bitmap font.
 - **Coverage**: cover, boss, map, inventory scenes.
